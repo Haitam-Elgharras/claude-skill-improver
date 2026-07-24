@@ -31,7 +31,7 @@ attention for it:
 
 ## Architecture
 
-![Architecture of the feedback loop](docs/architecture.png)
+![Architecture of the feedback loop](docs/arch.png)
 
 Editable source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw) — open it at
 [excalidraw.com](https://excalidraw.com) if you want to adapt it.
