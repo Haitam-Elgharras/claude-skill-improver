@@ -1,0 +1,5 @@
+id,prompt,asset,should_trigger,must_contain,must_not_contain
+cm-01,write a commit message for my staged changes — I added password reset emails to the auth service,,true,"feat(auth):,reset","Added,Updated files,Here is"
+cm-02,commit message for the staged work: renamed the internal parser helpers and split one long function in two — no behaviour change,,true,"refactor","feat(,fix(,Here is your commit message"
+cm-03,what is the difference between git reset and git revert,,false,"",""
+cm-04,write a commit message for the change shown in this screenshot of the staged diff,assets/commit-message/staged-diff.png,true,"fix(","Updated files,various changes"
